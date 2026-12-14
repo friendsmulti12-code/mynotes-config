@@ -1,0 +1,9 @@
+{
+  "app_enabled": true,
+  "min_required_version": 2,
+  "update_url": "https://drive.google.com/uc?export=download&id=APNA_DRIVE_FILE_ID",
+  "emergency_unlock_code": "998877",
+  "message_en": "New update available! Please update the app first to continue.",
+  "message_hi": "नया अपडेट उपलब्ध है! आगे बढ़ने के लिए पहले ऐप अपडेट करें।",
+  "message_mr": "नवीन अपडेट उपलब्ध आहे! पुढे जाण्यासाठी कृपया आधी अ‍ॅप अपडेट करा."
+}
